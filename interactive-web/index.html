@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🚀 Interactive Web Page</h1>
+    <button id="toggleTheme">Toggle Dark/Light Mode</button>
+  </header>
+
+  <main>
+    <!-- Part 1: Event Handling -->
+    <section>
+      <h2>Part 1: Event Handling</h2>
+      <button id="greetBtn">Click Me</button>
+      <p id="message"></p>
+    </section>
+
+    <!-- Part 2: Interactive Elements -->
+    <section>
+      <h2>Part 2: Interactive Features</h2>
+
+      <!-- Counter -->
+      <div class="feature-box">
+        <button id="countBtn">Click to Increase Counter</button>
+        <p id="counter">Count: 0</p>
+      </div>
+
+      <!-- Collapsible FAQ -->
+      <div class="feature-box">
+        <h3>FAQ Section</h3>
+        <button class="faq-toggle">What is JavaScript?</button>
+        <p class="faq-answer">JavaScript is the language of interactivity on the web!</p>
+      </div>
+    </section>
+
+    <!-- Part 3: Form Validation -->
+    <section>
+      <h2>Part 3: Form Validation</h2>
+      <form id="signupForm">
+        <label>Name: <input type="text" id="name"></label><br>
+        <label>Email: <input type="text" id="email"></label><br>
+        <label>Password: <input type="password" id="password"></label><br>
+        <button type="submit">Sign Up</button>
+      </form>
+      <p id="formFeedback"></p>
+    </section>
+  </main>
+</body>
+</html>
